@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.2.0 (2026-12-03)
+
+- **Design team** for redesigns (`references/design-team.md`): several designers, one design skill each, debate in two rounds; the orchestrator verifies their claims and synthesizes; the user settles splits one question at a time; then one clickable prototype, an audit pass and Playwright checks before the pick.
+- Task step 4 offers it for redesigns; Setup and Adopt ask once and record the lenses in TEAM.md.
+- Skill notes for `hallmark`, the Astryx plugin (reference only) and the 21st.dev MCP (search only unless the user pays).
+
 ## 0.1.0 (2026-11-23)
 
 First public release.

@@ -36,7 +36,7 @@ Check in order. If the user's words name a mode ("new task", "resume task 27"), 
 | `docs/PROGRESS.md` "Active task" names a card that is not `done`, or an audit | Resume | `references/resume.md` |
 | Otherwise | Task | `references/task.md` |
 
-Every mode also reads `references/grill.md` and `references/security.md`. Setup and Adopt read `references/roles.md`, `references/skills-and-design.md` and `references/token-rules.md`. Task, Resume and Audit read `references/dispatch.md` and `references/gates.md`. Audit and the Reviewer read `references/security-checklist.md` and the matching `references/stack-notes/` files.
+Every mode also reads `references/grill.md` and `references/security.md`. Setup and Adopt read `references/roles.md`, `references/skills-and-design.md` and `references/token-rules.md`. Task, Resume and Audit read `references/dispatch.md` and `references/gates.md`; Task and Resume also read `references/design-team.md` when a frontend lane is a redesign. Audit and the Reviewer read `references/security-checklist.md` and the matching `references/stack-notes/` files.
 
 At the start of any run, if `docs/SECURITY.md` says the last audit was more than 3 months ago, say so in one line and offer `psgs audit`.
 
@@ -53,6 +53,7 @@ At the start of any run, if `docs/SECURITY.md` says the last audit was more than
 | `references/dispatch.md` | How to reach each model on each host; lane rules |
 | `references/gates.md` | Checker, fail loop, Reviewer |
 | `references/skills-and-design.md` | Sides, disciplines, skill installs, design-system tiers |
+| `references/design-team.md` | Frontend design team: lenses, two debate rounds, synthesis, one prototype, audit, Playwright, pick |
 | `references/token-rules.md` | Strict vs light token rules, `oc` for web reads |
 | `references/security.md` | Agent security rules, sensitive-path guard, evidence, private findings, supply chain, environments, intake, audit triggers |
 | `references/audit.md` | Audit mode: intake, read-only code pass, approval, fix round, human checks, report |

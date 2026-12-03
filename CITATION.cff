@@ -9,8 +9,8 @@ abstract: >-
 type: software
 authors:
   - alias: "Ivan-Ryukendo"
-version: "0.1.0"
-date-released: "2026-11-23"
+version: "0.2.0"
+date-released: "2026-12-03"
 license: MIT
 repository-code: "https://github.com/Ivan-Ryukendo/psgs"
 url: "https://github.com/Ivan-Ryukendo/psgs"

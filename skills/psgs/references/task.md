@@ -24,6 +24,8 @@ Add a line to `docs/TASKS.md`. If the task adds payments, uploads, AI calls, aut
 
 If the card has any frontend lane, ask: "HTML mockups first, or apply directly?" (one question). If mockups: the first frontend lane builds variants behind a switcher (Emil's `prototype` skill if installed). The user picks one, it is saved under `docs/design/mockups/NN-<slug>/`, and the port must match it.
 
+For a redesign, a new screen family, or when TEAM.md says `Design team: always`, offer the design team instead (`design-team.md`): several designers with one design skill each, two debate rounds, a synthesis, one clickable prototype, an audit and Playwright checks.
+
 ## 5. Plan gate
 
 Show a short plan: lanes with their models, owned files, order, gates, hard stops. Ask for "go". Set the card to `Status: approved`. Nothing runs before this.
