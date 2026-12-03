@@ -40,3 +40,5 @@ Ask for the look before any mockup: links or screenshots the user likes, or a pi
 ## Mockups
 
 Setup asks once for DESIGN.md: mockups first, or apply directly? Task mode asks again for **every task with a frontend lane**. Mockups are HTML, mobile-first, with a variant switcher. Approved ones are saved under `docs/design/mockups/`, and the port must match.
+
+Ask once at Setup or Adopt: use the **design team** (`design-team.md`) for redesigns? If yes, record in TEAM.md the lenses (one lead skill each), the shared skills every designer loads, any inspiration catalogue, and the designer model. Skills it commonly uses: `hallmark` (`Nutlope/hallmark`), the Astryx plugin (`meta/astryx`, reference only), the 21st.dev MCP (`21st-dev/magic-mcp`, search only unless the user pays), `modern-web-guidance`. Vet each before install.

@@ -4,7 +4,7 @@
 
 <p align="center">
   <a href="LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/license-MIT-34D399?style=flat-square"></a>
-  <img alt="Version 0.1.0" src="https://img.shields.io/badge/version-0.1.0-A78BFA?style=flat-square">
+  <img alt="Version 0.2.0" src="https://img.shields.io/badge/version-0.2.0-A78BFA?style=flat-square">
   <img alt="Format: Agent Skills (SKILL.md)" src="https://img.shields.io/badge/format-SKILL.md-38BDF8?style=flat-square">
   <img alt="Hosts: Claude Code, Codex, OpenCode, Hermes Agent and more" src="https://img.shields.io/badge/hosts-Claude%20Code%20%C2%B7%20Codex%20%C2%B7%20OpenCode%20%C2%B7%20Hermes-1A2244?style=flat-square">
 </p>
@@ -284,9 +284,9 @@ psgs never swaps a model silently. The command that worked for each role is save
 
 psgs is built to spend tokens where judgment is needed and nowhere else.
 
-<p align="center"><img src="assets/token-budget.svg" alt="Bytes loaded per mode: whole skill 88 KB, Audit 41 KB, Setup 29 KB, Task 25 KB, SKILL.md 5.7 KB" width="100%"></p>
+<p align="center"><img src="assets/token-budget.svg" alt="Bytes loaded per mode: whole skill 91 KB, Audit 41 KB, Setup 29 KB, Task 25 KB, SKILL.md 5.8 KB" width="100%"></p>
 
-**It loads only what the current mode needs.** The skill holds about 88 KB of instructions and templates, but the host first loads only `SKILL.md` (about 5.7 KB). After that, it reads only the files for the current mode:
+**It loads only what the current mode needs.** The skill holds about 91 KB of instructions and templates, but the host first loads only `SKILL.md` (about 5.8 KB). After that, it reads only the files for the current mode:
 
 | Mode | Loaded | Share of the skill |
 |---|---|---|
@@ -460,7 +460,7 @@ If psgs helps your work or research, please cite it. GitHub shows a **"Cite this
   author  = {Ivan-Ryukendo},
   title   = {psgs: project starter guide skill},
   year    = {2026},
-  version = {0.1.0},
+  version = {0.2.0},
   url     = {https://github.com/Ivan-Ryukendo/psgs},
   license = {MIT}
 }

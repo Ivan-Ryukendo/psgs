@@ -38,6 +38,7 @@ Generalizes the workflow Ivan used to build a production web app: grill, then a 
 | Q26 | Reviewer has fresh context and runs at two points: before production for migration, auth or security changes, and on the final diff before push |
 | Q27 | Mockup question asked for every task with a frontend lane |
 | Q28 | (2026-11-23, publishing pass) Setup only for an empty repo; a repo with code, `AGENTS.md` or `CLAUDE.md` but no `docs/TEAM.md` goes to Adopt, which offers to write a missing `AGENTS.md`. Hermes Agent added to dispatch |
+| Q29 | (2026-12-03) Design team for redesigns: 3 to 5 designers on a mid-tier model, one lead design skill each plus shared skills, two rounds (proposals, then critique of each other), orchestrator verifies code claims and synthesizes, splits go to the user one at a time, then one clickable prototype, an audit pass and Playwright checks before the pick. New `references/design-team.md`; offered from Task step 4 and asked once at Setup/Adopt. Proven on a real redesign before publishing |
 
 ## Security decisions (Ivan, 2026-11-14)
 
